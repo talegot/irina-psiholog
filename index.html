@@ -94,6 +94,11 @@
   .hero__col { position: absolute; inset: 0; z-index: 2; pointer-events: none;
     background: linear-gradient(to right, rgb(246 242 234 / .96) 0%, rgb(246 242 234 / .82) 30%, rgb(246 242 234 / .28) 48%, transparent 62%); }
   .hero__copy { bottom: clamp(4.5rem, 13vh, 9rem); max-width: min(46rem, 60vw); }
+  /* плашка «Демо для …»: видна и на телефоне, без анимации, снимается по просьбе */
+  .demo-for { display: inline-flex; align-items: center; gap: .55em; margin-bottom: var(--v-3);
+    padding: .42em .9em .42em .75em; border: 1px solid var(--v-hair); border-radius: 999px; background: var(--v-surface);
+    font-family: var(--v-font-text); font-size: .82rem; font-weight: 500; letter-spacing: .02em; color: var(--v-ink-soft); }
+  .demo-for__dot { width: .55em; height: .55em; border-radius: 50%; background: var(--v-accent-deep); flex: none; }
   .hero__label { display: block; margin-bottom: var(--v-4); }
   .hero__copy .v-display { font-size: clamp(2.1rem, 1.15rem + 3vw, 3.65rem); }
   .hero__copy .v-lede { margin-top: var(--v-5); max-width: 42ch; font-size: clamp(1.02rem, .95rem + .4vw, 1.22rem); }
@@ -396,6 +401,7 @@
         </div>
 
         <div class="v-copy v-copy--lead hero__copy" data-v-cue="0 0.9 0 0.1">
+          <div class="demo-for"><span class="demo-for__dot" aria-hidden="true"></span>Демо для Ирины Мищенко</div>
           <span class="v-label hero__label">Личный и семейный приём</span>
           <h1 class="v-display v-display--xl" data-v-kinetic="lines">Психолог в Новосибирске – можно прийти как есть</h1>
           <p class="v-lede">Взрослые и подростки, очно на Романова, 39 и онлайн. Первая встреча – знакомство: разговор о том, что происходит, без обязательств и осуждения.</p>
